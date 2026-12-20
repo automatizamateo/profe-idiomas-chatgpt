@@ -1,0 +1,11 @@
+# Nunca se publica: el libro ni nada generado a partir de él (copyright)
+libro/
+extraido/
+clases/
+salida/
+*.pdf
+*.djvu
+*.epub
+
+.DS_Store
+__pycache__/
