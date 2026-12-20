@@ -63,7 +63,7 @@ Coste aproximado con un agente: una tarde. Un libro de 15 unidades da unas 100 c
 
 ### 1. Prepara la carpeta
 ```bash
-git clone https://github.com/<tu-usuario>/profe-idiomas-chatgpt.git mi-profesor
+git clone https://github.com/automatizamateo/profe-idiomas-chatgpt.git mi-profesor
 cd mi-profesor
 mkdir libro
 # copia tu libro dentro de libro/  (está en .gitignore: no se sube nunca)
